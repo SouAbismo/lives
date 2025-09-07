@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EuSouAbismo - Links</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(0deg, #491DE0, #1465E0);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .main-container {
+            max-width: 500px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        
+        .profile-box {
+            width: 100%;
+            background: rgba(0, 0, 0, 0);
+            border-radius: 15px;
+            padding: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0);
+            text-align: center;
+        }
+        
+        .container {
+            width: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            text-align: center;
+        }
+        
+        .profile {
+            margin-bottom: 10px;
+        }
+        
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 0px solid white;
+            margin-bottom: 15px;
+        }
+        
+        .email {
+            color: #fff;
+            font-size: 18px;
+            font-weight: 400;
+            word-break: break-word;
+        }
+        
+        .info-box {
+            border-radius: 12px;
+            padding: 5px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .info-title {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 30px;
+            color: #fff;
+            
+        }
+        
+        .info-text {
+            color: #5e5e5e;
+            font-size: 18px;
+            line-height: 1.5;
+            margin: 30px;
+        }
+        
+        .info-hora {
+            color: #a8a7a7;
+            font-size: 18px;
+            font-weight: 500;
+            line-height: 1.5;
+            margin-top: 20px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 40px;
+        }
+        
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            flex: 1;
+            max-width: 180px;
+        }
+        
+        .btn-twitch {
+            background: #6441a5;
+            color: white;
+        }
+        
+        .btn-kick {
+            background: #53fc18;
+            color: black;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        .btn i {
+            margin-right: 8px;
+            font-size: 18px;
+        }
+        
+        @media (max-width: 480px) {
+            .main-container {
+                padding: 0;
+            }
+            
+            .profile-box, .container {
+                padding: 20px;
+            }
+            
+            .buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <!-- Novo retângulo para a foto e email -->
+        <div class="profile-box">
+            <div class="profile">
+                <img src="https://files.kick.com/images/user/72553427/profile_image/conversion/0dd9da64-7772-4e3b-973d-17d84c95238e-fullsize.webp" alt="Profile" class="profile-img">
+                <div class="email">souabismo.contato@gmail.com</div>
+            </div>
+        </div>
+        
+        <!-- Retângulo original com as informações de live -->
+        <div class="container">
+            <div class="info-box">
+                <div class="info-title">Onde posso ver as lives?</div>
+                <div class="info-text">Atualmente, as opções é só Twitch e Kick, ta achando ruim faz o pix!.</div>
+                <div class="info-hora">Seg - Qua - Sex ás 18h</div>
+                
+                <div class="buttons">
+                    <a href="https://www.twitch.tv/eusouabismo" target="_blank" class="btn btn-twitch">
+                        <i class="fab fa-twitch"></i> Twitch
+                    </a>
+                    <a href="https://kick.com/EuSouAbismo" target="_blank" class="btn btn-kick">
+                        <i class="fas fa-house"></i> Kick
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
